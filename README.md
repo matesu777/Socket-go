@@ -1,28 +1,29 @@
 # ChatTerminalGo
 
-Um aplicativo de chat simples para terminal (cliente e servidor) feito em Go. A comunicação de rede é feita utilizando chamadas de sistema (`syscall`) para manipulação de sockets em baixo nível.
+A simple terminal-based chat application (client and server) built in Go. Network communication is implemented using low-level socket handling through syscall system calls.
 
-## Como usar
+## How to use 
 
-Certifique-se de ter o Go instalado. Você precisará de dois terminais abertos: um para rodar o servidor e outro (ou mais) para os clientes.
+Make sure you have Go installed. You will need two terminal windows open: one to run the server and another (or more) for the clients.
 
-### 1. Iniciando o Servidor
-No primeiro terminal, inicie o servidor definindo o IP e a porta:
+### 1. Starting the server
+
+In the first terminal, start the server by defining the IP address and port:
 ` ` `bash
 go run main.go -mode=server -ip=127.0.0.1 -port=8080
 ` ` `
 
-### 2. Conectando um Cliente
-No segundo terminal, conecte-se informando o seu nome de usuário:
+### 2. Connecting a Client
+In the second terminal, connect to the server and provide your username:
 ` ` `bash
-go run main.go -mode=client -ip=127.0.0.1 -port=8080 -name=MeuUsuario
+go run main.go -mode=client -ip=127.0.0.1 -port=8080 -name=MyUser
 ` ` `
 
-## Opções (Flags)
+## Flags
 
-A aplicação aceita os seguintes parâmetros de linha de comando:
+The application accepts the following command-line parameters:
 
-* `-mode`: Define o comportamento da aplicação. Valores aceitos: `server` ou `client` (padrão: `server`).
-* `-ip`: O endereço IP para o servidor escutar ou para o cliente se conectar (padrão: `0.0.0.0`).
-* `-port`: A porta de conexão (padrão: `8080`).
-* `-name`: O seu nome de usuário que aparecerá nas mensagens do chat (padrão: `myUsername`).
+* `-mode`: Defines the application behavior. Accepts values: `server` or `client` (default: `server`).
+* `-ip`: The IP address for the server to listen on or for the client to connect to (default: `0.0.0.0`).
+* `-port`: Connection port (default: `8080`).
+* `-name`: Your username displayed in chat messages (default: `myUsername`).
