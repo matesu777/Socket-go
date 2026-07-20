@@ -9,15 +9,15 @@ Make sure you have Go installed. You will need two terminal windows open: one to
 ### 1. Starting the server
 
 In the first terminal, start the server by defining the IP address and port:
-` ` `bash
+```bash
 go run main.go -mode=server -ip=127.0.0.1 -port=8080
-` ` `
+```
 
 ### 2. Connecting a Client
 In the second terminal, connect to the server and provide your username:
-` ` `bash
+```bash
 go run main.go -mode=client -ip=127.0.0.1 -port=8080 -name=MyUser
-` ` `
+```
 
 ## Flags
 
